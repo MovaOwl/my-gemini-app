@@ -1,0 +1,10 @@
+{
+  "name": "Мечта в квадрате",
+  "description": "A professional real estate platform with property listings, news management, and a secure admin dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
